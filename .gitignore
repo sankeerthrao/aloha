@@ -1,4 +1,54 @@
-.idea
-.DS_store
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# === ALOHA specific ===
 /aloha.egg-info/
 /aloha_scripts/.idea/
+aloha_config.yaml
+
+# === IDE ===
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# === OS ===
+.DS_Store
+.DS_store
+Thumbs.db
+
+# === Testing / Coverage ===
+.coverage
+htmlcov/
+coverage.xml
+.pytest_cache/
+.mypy_cache/
+
+# === Data ===
+*.hdf5
+*.h5
+*.npz
+/data/
+
+# === Logs ===
+logs/
+*.log
+
+# === Virtual environments ===
+.venv/
+venv/
+env/
+
+# === Jupyter ===
+.ipynb_checkpoints/
